@@ -1,0 +1,4 @@
+D:\HD\Madushan ilangakon\C#\Replly Assignment\Login page\LoginForm\LoginForm\bin\Release\LoginForm.exe.config
+D:\HD\Madushan ilangakon\C#\Replly Assignment\Login page\LoginForm\LoginForm\obj\Release\LoginForm.Form1.resources
+D:\HD\Madushan ilangakon\C#\Replly Assignment\Login page\LoginForm\LoginForm\obj\Release\LoginForm.Properties.Resources.resources
+D:\HD\Madushan ilangakon\C#\Replly Assignment\Login page\LoginForm\LoginForm\obj\Release\LoginForm.csproj.GenerateResource.Cache
